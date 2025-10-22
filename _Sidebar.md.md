@@ -4,8 +4,6 @@
   * [Зоны ответственности](https://github.com/dguzhavin/TechTeamDOCS/wiki/Зоны-ответственности)
   * [Организационная структура](https://github.com/dguzhavin/TechTeamDOCS/wiki/Организационная-структура)
   * [Реестр типовых задач и компетенций](https://github.com/dguzhavin/TechTeamDOCS/wiki/Реестр-типовых-задач-и-компетенций)
-  * [Прием задач от внутренних заказчиков]()
-
 
 * Регламенты и стандарты
   * [Приоритизация задач](Regulations/Prioritization.md)
