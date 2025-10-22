@@ -1,4 +1,4 @@
-* [Home](Home.md)
+* [Home](https://github.com/dguzhavin/TechTeamDOCS/wiki)
 
 * Организация отдела
   * [Зоны ответственности](Organization/Responsibilities.md)
