@@ -9,7 +9,7 @@
   * [Приоритизация задач](https://github.com/dguzhavin/TechTeamDOCS/wiki/Регламент-приоритизации-задач)
   * [Оценка трудоёмкости](https://github.com/dguzhavin/TechTeamDOCS/wiki/Регламент-оценки-трудоёмкости-задач)
   * [Трекинг и прием задач](https://github.com/dguzhavin/TechTeamDOCS/wiki/Трекинг-и-прием-задач)
-  * [Ревью и контроль качества]()
+  * [Ревью и контроль качества](https://github.com/dguzhavin/TechTeamDOCS/wiki/Ревью-задач-и-контроль-качества)
 
 * Технические домены
   * [ALCM]()
