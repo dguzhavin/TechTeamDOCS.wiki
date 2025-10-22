@@ -3,7 +3,9 @@
 * Организация отдела
   * [Зоны ответственности](https://github.com/dguzhavin/TechTeamDOCS/wiki/Зоны-ответственности)
   * [Организационная структура](https://github.com/dguzhavin/TechTeamDOCS/wiki/Организационная-структура)
-  * [Система трекинга задач](Organization/TaskTracking.md)
+  * [Реестр типовых задач и компетенций]()
+  * [Прием задач от внутренних заказчиков]()
+
 
 * Регламенты и стандарты
   * [Приоритизация задач](Regulations/Prioritization.md)
