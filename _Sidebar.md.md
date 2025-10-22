@@ -7,7 +7,7 @@
 
 * Регламенты и стандарты
   * [Приоритизация задач](https://github.com/dguzhavin/TechTeamDOCS/wiki/Регламент-приоритизации-задач)
-  * [Оценка трудоёмкости](Regulations/Estimation.md)
+  * [Оценка трудоёмкости](https://github.com/dguzhavin/TechTeamDOCS/wiki/Регламент-оценки-трудоёмкости-задач)
   * [Трекинг и прием задач](https://github.com/dguzhavin/TechTeamDOCS/wiki/Трекинг-и-прием-задач)
   * [Ревью и контроль качества](Regulations/ReviewChecklists.md)
 
