@@ -2,7 +2,7 @@
 
 * Организация отдела
   * [Зоны ответственности](https://github.com/dguzhavin/TechTeamDOCS/wiki/Зоны-ответственности)
-  * [Организационная структура](Organization/Structure.md)
+  * [Организационная структура](https://github.com/dguzhavin/TechTeamDOCS/wiki/Организационная-структура)
   * [Система трекинга задач](Organization/TaskTracking.md)
 
 * Регламенты и стандарты
