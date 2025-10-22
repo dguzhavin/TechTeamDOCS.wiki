@@ -8,7 +8,7 @@
 * Регламенты и стандарты
   * [Приоритизация задач](Regulations/Prioritization.md)
   * [Оценка трудоёмкости](Regulations/Estimation.md)
-  * [Шаблон постановки задач](Regulations/TaskTemplate.md)
+  * [Трекинг и прием задач](https://github.com/dguzhavin/TechTeamDOCS/wiki/Трекинг-и-прием-задач)
   * [Ревью и контроль качества](Regulations/ReviewChecklists.md)
 
 * Технические домены
