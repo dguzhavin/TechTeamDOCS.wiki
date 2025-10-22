@@ -6,7 +6,7 @@
   * [Реестр типовых задач и компетенций](https://github.com/dguzhavin/TechTeamDOCS/wiki/Реестр-типовых-задач-и-компетенций)
 
 * Регламенты и стандарты
-  * [Приоритизация задач](Regulations/Prioritization.md)
+  * [Приоритизация задач](https://github.com/dguzhavin/TechTeamDOCS/wiki/Регламент-приоритизации-задач)
   * [Оценка трудоёмкости](Regulations/Estimation.md)
   * [Трекинг и прием задач](https://github.com/dguzhavin/TechTeamDOCS/wiki/Трекинг-и-прием-задач)
   * [Ревью и контроль качества](Regulations/ReviewChecklists.md)
