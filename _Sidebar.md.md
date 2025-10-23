@@ -22,6 +22,5 @@
   * [Пример чек-листа ревью](https://github.com/dguzhavin/TechTeamDOCS/wiki/Пример-чек%E2%80%90листа-ревью)
 
 * Обмен опытом и база знаний
-  * [Лучшие практики]()
-  * [Weekly кейсы]()
+  * [Лучшие практики](https://github.com/dguzhavin/TechTeamDOCS/wiki/Лучшие-практики)
   * [Инструменты и утилиты]()
