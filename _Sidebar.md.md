@@ -23,4 +23,4 @@
 
 * Обмен опытом и база знаний
   * [Лучшие практики](https://github.com/dguzhavin/TechTeamDOCS/wiki/Лучшие-практики)
-  * [Инструменты и утилиты]()
+  * [Инструменты и утилиты](https://github.com/dguzhavin/TechTeamDOCS/wiki/Инструменты-и-утилиты)
