@@ -14,7 +14,7 @@
 * Технические домены
   * [ALCM](https://github.com/dguzhavin/TechTeamDOCS/wiki/ALCM-—-внедрение-и-сопровождение)
   * [WF](https://github.com/dguzhavin/TechTeamDOCS/wiki/WF-—-доработки-и-поддержка)
-  * [Интеграции]()
+  * [Интеграции](https://github.com/dguzhavin/TechTeamDOCS/wiki/Интеграции-—-типовые-и-сложные)
   * [Скрипты и приложения]()
 
 * Шаблоны и артефакты
