@@ -15,7 +15,7 @@
   * [ALCM](https://github.com/dguzhavin/TechTeamDOCS/wiki/ALCM-—-внедрение-и-сопровождение)
   * [WF](https://github.com/dguzhavin/TechTeamDOCS/wiki/WF-—-доработки-и-поддержка)
   * [Интеграции](https://github.com/dguzhavin/TechTeamDOCS/wiki/Интеграции-—-типовые-и-сложные)
-  * [Скрипты и приложения]()
+  * [Скрипты и приложения](https://github.com/dguzhavin/TechTeamDOCS/wiki/Скрипты-и-приложения-—-кастомные-и-типовые-решения)
 
 * Шаблоны и артефакты
   * [Пример шаблона задачи]()
