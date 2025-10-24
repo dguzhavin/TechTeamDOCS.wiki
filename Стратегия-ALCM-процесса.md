@@ -59,7 +59,7 @@ Doc версия - [скачать](https://github.com/dguzhavin/TechTeamDOCS/bl
     * Пользователи продолжают работу без потери собственных аналитических объектов.
 
 ## 6. Схема процесса
-![alt](https://i.ibb.co/WvbBG5wx/ALCM.jpg)
+![img](https://i.ibb.co/s90sbRGm/ALCM.jpg)
 
 ## 7. Ограничения и контроль качества
 ### 7.1. Ограничения процесса
