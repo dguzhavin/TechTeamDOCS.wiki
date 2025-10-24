@@ -2,6 +2,8 @@
 
 _**!АКТУАЛЬНО ДЛЯ ВЕРСИЙ 9.200+**_
 
+Doc версия - [скачать](https://github.com/dguzhavin/TechTeamDOCS/blob/main/Методология%20ALCM%20процесса_ШАБЛОН.docx)
+
 ***
 
 
