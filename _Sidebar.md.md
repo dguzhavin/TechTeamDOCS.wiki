@@ -10,6 +10,8 @@
   * [Оценка трудоёмкости](https://github.com/dguzhavin/TechTeamDOCS/wiki/Регламент-оценки-трудоёмкости-задач)
   * [Трекинг и прием задач](https://github.com/dguzhavin/TechTeamDOCS/wiki/Трекинг-и-прием-задач)
   * [Ревью и контроль качества](https://github.com/dguzhavin/TechTeamDOCS/wiki/Ревью-задач-и-контроль-качества)
+  * [Правила эскалации](https://github.com/dguzhavin/TechTeamDOCS/wiki/Правила-эскалации)
+  * [Оценка и закрытие задачи](https://github.com/dguzhavin/TechTeamDOCS/wiki/Рейтинг-выполненной-задачи)
 
 * Технические домены
   * [ALCM](https://github.com/dguzhavin/TechTeamDOCS/wiki/ALCM-—-внедрение-и-сопровождение)
