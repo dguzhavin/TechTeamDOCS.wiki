@@ -20,7 +20,7 @@
   * [Скрипты и приложения](https://github.com/dguzhavin/TechTeamDOCS/wiki/Скрипты-и-приложения-—-кастомные-и-типовые-решения)
 
 * Шаблоны и артефакты
-  * [Пример шаблона задачи](https://github.com/dguzhavin/TechTeamDOCS/wiki/Пример-шаблона-задачи)
+  * [Шаблон задачи](https://github.com/dguzhavin/TechTeamDOCS/wiki/Шаблон-задачи)
   * [Пример чек-листа ревью](https://github.com/dguzhavin/TechTeamDOCS/wiki/Пример-чек%E2%80%90листа-ревью)
   * [Документация ALCM](https://github.com/dguzhavin/TechTeamDOCS/wiki/Документация-ALCM)
 
