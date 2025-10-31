@@ -12,6 +12,7 @@
   * [Ревью и контроль качества](https://github.com/dguzhavin/TechTeamDOCS/wiki/Ревью-задач-и-контроль-качества)
   * [Правила эскалации](https://github.com/dguzhavin/TechTeamDOCS/wiki/Правила-эскалации)
   * [Оценка и закрытие задачи](https://github.com/dguzhavin/TechTeamDOCS/wiki/Рейтинг-выполненной-задачи)
+  * [Дополнительные задачи по скриптам](https://github.com/dguzhavin/TechTeamDOCS/wiki/%D0%97%D0%B0%D0%B4%D0%B0%D1%87%D0%B8-%D0%BF%D0%BE-%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%BA%D0%B5-(%D1%81%D0%BA%D1%80%D0%B8%D0%BF%D1%82%D1%8B))
 
 * Технические домены
   * [ALCM](https://github.com/dguzhavin/TechTeamDOCS/wiki/ALCM-—-внедрение-и-сопровождение)
