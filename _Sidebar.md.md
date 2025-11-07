@@ -27,4 +27,5 @@
 
 * Обмен опытом и база знаний
   * [Лучшие практики](https://github.com/dguzhavin/TechTeamDOCS/wiki/Лучшие-практики)
+  * [Частые вопросы](https://github.com/dguzhavin/TechTeamDOCS/wiki/Ответы-на-частые-вопросы)
   * [Инструменты и утилиты](https://github.com/dguzhavin/TechTeamDOCS/wiki/Инструменты-и-утилиты)
